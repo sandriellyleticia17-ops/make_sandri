@@ -1,0 +1,53 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #fff0f5;
+}
+
+header {
+    background-color: #7f0a8a;
+    color: white;
+    text-align: center;
+    padding: 30px 0;
+    font-size: 2em;
+}
+
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 40px 20px;
+    gap: 30px;
+}
+
+.makeup-item {
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    width: 280px;
+    padding-bottom: 20px;
+    transition: transform 0.3s ease;
+}
+
+.makeup-item:hover {
+    transform: scale(1.03);
+}
+
+.makeup-item img {
+    width: 100%;
+    height: auto;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+.makeup-item h2 {
+    margin: 15px 0 10px;
+    color: #333;
+}
+
+.makeup-item p {
+    font-size: 1.2em;
+    color: #8912b8;
+    font-weight: bold;
+}
